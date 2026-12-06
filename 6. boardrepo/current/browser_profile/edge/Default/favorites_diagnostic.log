@@ -217,3 +217,47 @@
 2026-12-02 07:58:33.160: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-02 07:58:33.160: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-02 07:58:41.706: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:06:47.989: [INFO] CurrentProfilePath: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:06:47.989: [INFO] Profiles total count: 1
+2026-12-06 03:06:47.989: [INFO] Profile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-02T07:58:33.141Z
+2026-12-06 03:06:47.989: [INFO] LastUsedProfileDir: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:06:47.989: [INFO] MostRecentlyActiveProfile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-02T07:58:33.141Z
+2026-12-06 03:06:47.989: [INFO] VisibilityChanged: 0
+2026-12-06 03:06:48.028: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 03:06:48.028: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 03:06:48.028: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 03:06:48.028: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:00.582: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:01.083: [INFO] CurrentProfilePath: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:07:01.083: [INFO] Profiles total count: 1
+2026-12-06 03:07:01.083: [INFO] Profile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-06T03:06:48.010Z
+2026-12-06 03:07:01.083: [INFO] LastUsedProfileDir: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:07:01.083: [INFO] MostRecentlyActiveProfile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-06T03:06:48.010Z
+2026-12-06 03:07:01.083: [INFO] VisibilityChanged: 0
+2026-12-06 03:07:01.124: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 03:07:01.124: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 03:07:01.124: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 03:07:01.124: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:09.322: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:09.821: [INFO] CurrentProfilePath: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:07:09.821: [INFO] Profiles total count: 1
+2026-12-06 03:07:09.821: [INFO] Profile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-06T03:07:01.102Z
+2026-12-06 03:07:09.821: [INFO] LastUsedProfileDir: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:07:09.821: [INFO] MostRecentlyActiveProfile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-06T03:07:01.102Z
+2026-12-06 03:07:09.821: [INFO] VisibilityChanged: 0
+2026-12-06 03:07:09.851: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 03:07:09.851: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 03:07:09.851: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 03:07:09.851: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:18.064: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:18.549: [INFO] CurrentProfilePath: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:07:18.549: [INFO] Profiles total count: 1
+2026-12-06 03:07:18.549: [INFO] Profile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-06T03:07:09.839Z
+2026-12-06 03:07:18.549: [INFO] LastUsedProfileDir: C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default
+2026-12-06 03:07:18.549: [INFO] MostRecentlyActiveProfile: name=개인 path=C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default lastActive=2026-12-06T03:07:09.839Z
+2026-12-06 03:07:18.549: [INFO] VisibilityChanged: 0
+2026-12-06 03:07:18.576: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 03:07:18.576: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 03:07:18.576: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 03:07:18.576: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:07:26.735: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
