@@ -1,6 +1,6 @@
-2026/12/06-12:07:24.578 2c5c Reusing MANIFEST C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
-2026/12/06-12:07:24.578 2c5c Recovering log #75
-2026/12/06-12:07:24.578 2c5c Reusing old log C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/000075.log 
-2026/12/06-12:07:24.630 46f0 Level-0 table #79: started
-2026/12/06-12:07:24.632 46f0 Level-0 table #79: 683444 bytes OK
-2026/12/06-12:07:24.633 46f0 Delete type=0 #75
+2026/12/06-12:09:08.422 1ca8 Reusing MANIFEST C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/12/06-12:09:08.423 1ca8 Recovering log #84
+2026/12/06-12:09:08.423 1ca8 Reusing old log C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/000084.log 
+2026/12/06-12:09:08.521 53e4 Level-0 table #89: started
+2026/12/06-12:09:08.522 53e4 Level-0 table #89: 683444 bytes OK
+2026/12/06-12:09:08.523 53e4 Delete type=0 #84

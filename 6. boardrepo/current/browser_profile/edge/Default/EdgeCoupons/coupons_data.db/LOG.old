@@ -1,6 +1,15 @@
-2026/12/06-12:07:15.893 7d08 Reusing MANIFEST C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
-2026/12/06-12:07:15.893 7d08 Recovering log #71
-2026/12/06-12:07:15.893 7d08 Reusing old log C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/000071.log 
-2026/12/06-12:07:15.929 61c0 Level-0 table #76: started
-2026/12/06-12:07:15.931 61c0 Level-0 table #76: 683444 bytes OK
-2026/12/06-12:07:15.932 61c0 Delete type=0 #71
+2026/12/06-12:08:59.698 20bc Reusing MANIFEST C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/12/06-12:08:59.699 20bc Recovering log #81
+2026/12/06-12:08:59.699 20bc Reusing old log C:\Users\kingm\Desktop\Automation_Manager_261107_3\6. BoardRepo\current\browser_profile\edge\Default\EdgeCoupons/coupons_data.db/000081.log 
+2026/12/06-12:08:59.750 74f0 Level-0 table #85: started
+2026/12/06-12:08:59.752 74f0 Level-0 table #85: 683444 bytes OK
+2026/12/06-12:08:59.753 74f0 Delete type=0 #81
+2026/12/06-12:08:59.753 74f0 Compacting 4@0 + 1@1 files
+2026/12/06-12:08:59.755 74f0 Generated table #86@0: 4 keys, 683351 bytes
+2026/12/06-12:08:59.755 74f0 Compacted 4@0 + 1@1 files => 683351 bytes
+2026/12/06-12:08:59.756 74f0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/06-12:08:59.756 74f0 Delete type=2 #73
+2026/12/06-12:08:59.756 74f0 Delete type=2 #76
+2026/12/06-12:08:59.756 74f0 Delete type=2 #79
+2026/12/06-12:08:59.756 74f0 Delete type=2 #82
+2026/12/06-12:08:59.756 74f0 Delete type=2 #85
